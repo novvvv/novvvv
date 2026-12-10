@@ -18,6 +18,9 @@ JP : K-Cyberセキュリティチャレンジ 忠清圏AI基盤悪性コード�
 KR : K-Cyber 악성코드 탐지대회 충청권 지역 예선 1위 <br>
 <br>
 
+🥈 Excellence Award, 2026 SW Convergence Capstone Design Competition, Kongju National University <br>
+JP : 2026年 公州大学校 SW融合キャップストーンデザインコンテスト 優秀賞 <br>
+
 🥈 Excellence Award (2nd Place), DigiMan Hackathon 2026 <br>
 JP : DigiMan Hackathon 2026 優秀賞 <br>
 
