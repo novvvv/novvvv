@@ -55,7 +55,7 @@ KR : AtCoder 기반 기업 알고리즘 대회 문항 특성 변화 분석 <br>
 <h2> Certificate </h2>
 JLPT N1 151 (2023.07) <br>
 SQLD (SQL Developer) (2025.09.19) <br>
-정보처리기사 필기 합격 (2026.04) <br>
+정보처리기사 (2026.12) <br>
 
 <h2> Experience </h2>
 [Internship] ymatics Company Backend Engineer (2026.07.01 ~2026.08.31)　<br>
