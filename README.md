@@ -1,11 +1,15 @@
 <div align="center">
+<b>English / 日本語</b> | <a href="https://github.com/novvvv/novvvv/blob/main/README.ko.md">English / 한국어</a>
 <h4> Introduction </h4>
-Kongju National University Computer Science <br> GPA 3.9/4.5 (2020.03 ~ 재학중) <br><br>
+<b>Backend Engineer</b> · Java / Spring Boot · Python / FastAPI · RAG <br>
+I work through problems firsthand, learn the principles behind them, and write them up in my own words. <br>
+JP : 自ら試して原理に納得し、自分の言葉で説明し直すことを大切にしています。 <br><br>
+Kongju National University Computer Science <br> GPA 3.9/4.5 (2020.03 ~ Present) <br><br>
 
 Contact <br>
 <a href="mailto:dohana1205@gmail.com"><img src="https://img.shields.io/badge/Gmail-dohana1205@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a><br>
-<a href="https://novlog.tistory.com/"><img src="https://img.shields.io/badge/Tistory-000000?style=flat-square&logo=tistory&logoColor=white"/></a><br>
-Tech Blog Total View 418K <br>
+<a href="https://doildev.com/"><img src="https://img.shields.io/badge/Tech_Blog-doildev.com-000000?style=flat-square"/></a><br>
+<a href="https://novlog.tistory.com/"><img src="https://img.shields.io/badge/Tistory-418K_views-000000?style=flat-square&logo=tistory&logoColor=white"/></a><br>
 <a href="https://doil-cv.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-doil--cv.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white"/></a><br>
 
 </div>
@@ -14,9 +18,7 @@ Tech Blog Total View 418K <br>
 
 🥇 K-Cyber Security Challenge AI-based malicious code detection No. 1 in the Chungcheong region <br>
 <a href="https://drive.google.com/file/d/1yPq6ryp7eAoaVPyu5102u1wwmCiC6jOw/view?usp=sharing"><img src="https://img.shields.io/badge/PDF-EA4335?style=flat-square&logo=googledrive&logoColor=white"/></a><br>
-JP : K-Cyberセキュリティチャレンジ 忠清圏AI基盤悪性コード探知1位 (2020) <br>
-KR : K-Cyber 악성코드 탐지대회 충청권 지역 예선 1위 <br>
-<br>
+JP : K-Cyberセキュリティチャレンジ AIを活用したマルウェア検知 忠清圏1位 (2020) <br>
 
 🥈 Excellence Award, 2026 SW Convergence Capstone Design Competition, Kongju National University <br>
 JP : 2026年 公州大学校 SW融合キャップストーンデザインコンテスト 優秀賞 <br>
@@ -26,66 +28,67 @@ JP : DigiMan Hackathon 2026 優秀賞 <br>
 
 🥉 BUSAN DIVE 2026 - 3rd Place (Jim Carry Sponsor Award) <br>
 JP : データ活用アプリ開発ハッカソン 企業賞 3位 (2026) <br>
-<br>
 
 🥉 Excellence Award, 2026 Chungnam IT KotH Hacking Hackathon <br>
 JP : 2026 忠南（チュンナム）IT KotH ハッキングハッカソン 優秀賞 <br>
-<br>
 
-🥉 Probono ICT Mentoring a social sector app development contest <br>
+Probono ICT Mentoring - Social Sector App Development Contest, Honorable Mention <br>
 <a href="https://drive.google.com/file/d/1GhzAXxu4eC_ubEH597vgmuPmWr_GZekF/view?usp=sharing"><img src="https://img.shields.io/badge/PDF-EA4335?style=flat-square&logo=googledrive&logoColor=white"/></a><br>
-JP : ICTメンタリングソーシャル部門アプリ開発コンテスト (2024) <br>
-KR : 프로보노 ICT 멘토링 사회적 약자 부문 입선 <br><br>
+JP : Probono ICTメンタリング ソーシャル部門 アプリ開発コンテスト 入選 (2024) <br>
 
 <h2> Paper </h2>
 KIPS 2024 - Development and Application of AI-based Hearing Assistance Application
 <a href="https://drive.google.com/file/d/1bvJHUd0QQY8eHsqgjDXobr71cdnTMqUX/view?usp=sharing"><img src="https://img.shields.io/badge/PDF-EA4335?style=flat-square&logo=googledrive&logoColor=white"/></a><br>
-JP : AIを基盤とした聴覚支援アプリケーションの開発と適用に関する研究  <br>
-KR : 인공지능 기반 청각 보조 애플리케이션 개발 및 적용 연구  <br><br>
-KCC 2026 - Optimizing the performance of Korean language technology blog RAG through hierarchical chunking and hybrid search considering HTML structure
+JP : AIを活用した聴覚支援アプリケーションの開発と適用に関する研究  <br><br>
+KCC 2026 - Optimizing Korean Tech RAG Performance via HTML-Aware Hierarchical Chunking and Hybrid Search
 <a href="https://drive.google.com/file/d/1UIYkhRCvJBscMVo8JSdOh0AvGvovtWYz/view?usp=sharing"><img src="https://img.shields.io/badge/PDF-EA4335?style=flat-square&logo=googledrive&logoColor=white"/></a><br>
-JP : HTML構造を考慮した階層的なチャンキングとハイブリッド検索を通じて韓国語技術ブログRAGの性能を最適化<br>
-KR : HTML기반 한국어 기술 블로그 RAG 계층적 청킹 최적화
-<br><br>
+JP : HTML構造を考慮した階層的チャンキングとハイブリッド検索による韓国語技術ブログRAGの性能最適化<br><br>
 DCS 2026 - AtCoder-based Corporate Algorithm Contest Characteristics Change Analysis
 <a href="https://drive.google.com/file/d/1kXiYSuYPrx-WHe7Ol9qLz_b2JzUQAA1T/view?usp=sharing"><img src="https://img.shields.io/badge/PDF-EA4335?style=flat-square&logo=googledrive&logoColor=white"/></a><br>
-JP : AtCoder ベース企業アルゴリズムコンテスト 特性変化分析 <br>
-KR : AtCoder 기반 기업 알고리즘 대회 문항 특성 변화 분석 <br>
+JP : AtCoderにおける企業アルゴリズムコンテストの問題特性の変化分析 <br>
 
 <h2> Certificate </h2>
 JLPT N1 151 (2023.07) <br>
 SQLD (SQL Developer) (2025.09.19) <br>
-정보처리기사 (2026.12) <br>
+情報処理技師（韓国国家資格） (2026.12) <br>
 
 <h2> Experience </h2>
-[Internship] ymatics Company Backend Engineer (2026.07.01 ~2026.08.31)　<br>
+[Internship] Ymatics - Backend Engineer Intern (2026.07 ~ 2026.08) <br>
+Legal RAG chatbot (Python / FastAPI): cut API response time by 43% (12.9s → 7.4s), built a RAGAS-based answer evaluation pipeline <br>
+JP : 法令RAGチャットボットの改善 · API応答時間を43%短縮（12.9秒 → 7.4秒）、RAGASによる回答自動評価パイプラインを構築 <br><br>
+[Hackathon] <a href="https://github.com/SoftBank-team-lily">SoftBank Hackathon 2026</a> (Preliminary Round) - Team Leader, Logging & Monitoring Module (2026.10) <br>
+JP : SoftBank Hackathon 2026 予選出場 · チームリーダー、ロギング・モニタリングモジュール開発 <br><br>
 [Circle] Nimda Security Programming Circle President (2024.12 ~ 2025.12) <br>
 [兵役] Korean Air Force 韓国空軍 (2021.09 ~ 2023.06) <br>
 
 <h2> Project </h2>
 
-### Nimda Community Web Site
+### Nimda Community Platform (Web)
 
-- Link : [nimda.kr](https://nimda.kr)
-- Feature : Internal algorithmic competition site and community in school circle
-- Role : Team Leader, BackEnd
-- Tech : Spring Boot, JPA, MySQL, AWS LightSail, RDS, Java
+- Link : [nimda.kr](https://nimda.kr) / [GitHub](https://github.com/Nimda-Security/Nimda)
+- Feature : Community and operations platform for the university security club, including its own programming contest
+- Role : Team Leader, Backend & Infra
+- Tech : Java, Spring Boot, Spring Security, JPA, MySQL, Redis, Docker, Nginx, AWS Lightsail
 - Date : `2025.09` ~ `2026.03`
-- Description : Refactoring in progress to enhance security and add community capabilities
+- Description : Rebuilt the club site after its previous hosting lost data, adding scheduled backups and logging. Built member authentication and permissions, and the initial deployment setup
+- JP : 旧サイトのデータ消失をきっかけに、定期バックアップとロギングを備えたサークル運営プラットフォームとして再構築。会員認証・権限と初期デプロイ環境を担当
 
 ### RAG Blog (Web/AI)
 
-- Feature : AI Chatbot Combination Blog that automatically responds to user questions by making up for user posts in real time
-- Tech : Next.js, FastAPI, RAG, ChromaDB, LangChain
+- Link : [GitHub](https://github.com/novvvv/RagBlog)
+- Feature : AI chatbot that answers reader questions based on the blog's own posts
 - Role : Personal Project
+- Tech : Next.js, FastAPI, MongoDB, LangChain, ChromaDB, BM25, RAGAS
 - Date : `2025.07` ~ `2025.12`
-- Description : Cloud deployment and code refactoring in progress for deployment
+- Description : Raised answer faithfulness from 0.747 to 0.851 with HTML-aware chunking and hybrid search (KCC 2026 paper). Preparing to move it to [doildev.com](https://doildev.com) with AI agent integration
+- JP : HTML構造を保つチャンキングとハイブリッド検索でFaithfulnessを0.747から0.851に改善（KCC 2026論文）。AI Agent連携を加え、doildev.comへの移行を準備中
 
-### Nyaki - Vocabulary App (Mobile/Web)
+### Nyaki - Vocabulary App (Web/Desktop)
 
-- Link : [github.com/novvvv/nyaki](https://github.com/novvvv/nyaki)
-- Feature : Vocabulary app that keeps one word list in sync between Web and iOS, offline-first on mobile with SM-2 spaced repetition
+- Link : [nyaki.kr](https://nyaki.kr) / [GitHub](https://github.com/novvvv/nyaki)
+- Feature : Vocabulary app with SM-2 spaced repetition, available as an installable web app and a macOS desktop companion (prototype)
 - Role : Personal Project
-- Tech : Flutter, Dart, Drift(SQLite), Next.js, TypeScript, FastAPI, PostgreSQL, Firebase Auth, Docker, AWS LightSail, GitHub Actions
-- Date : `2026.07` ~ 
-- Description : Cursor-based incremental sync between local DB and server, server-authoritative rewards to avoid last-write-wins conflicts on cumulative values
+- Tech : Next.js, TypeScript, Electron, Swift, FastAPI, PostgreSQL, Firebase Auth, Docker, AWS Lightsail, Cloudflare Workers, GitHub Actions
+- Date : `2026.07` ~
+- Description : The macOS app reads on-screen text with on-device OCR and translation, then saves words to the same word list as the web
+- JP : 画面の文字を端末内OCRで読み取って翻訳し、Webと同じ単語帳に保存できるmacOSアプリを開発中
