@@ -16,9 +16,9 @@ Contact <br>
 
 <h2> Award </h2>
 
-🥇 K-Cyber Security Challenge AI-based malicious code detection No. 1 in the Chungcheong region <br>
+🥇 K-Cyber Security Challenge AI-based malicious code detection - 1st Place, Chungcheong Regional Preliminary <br>
 <a href="https://drive.google.com/file/d/1yPq6ryp7eAoaVPyu5102u1wwmCiC6jOw/view?usp=sharing"><img src="https://img.shields.io/badge/PDF-EA4335?style=flat-square&logo=googledrive&logoColor=white"/></a><br>
-JP : K-Cyberセキュリティチャレンジ AIを活用したマルウェア検知 忠清圏1位 (2020) <br>
+JP : K-Cyberセキュリティチャレンジ AIを活用したマルウェア検知 忠清圏予選1位 (2020) <br>
 
 🥈 Excellence Award, 2026 SW Convergence Capstone Design Competition, Kongju National University <br>
 JP : 2026年 公州大学校 SW融合キャップストーンデザインコンテスト 優秀賞 <br>

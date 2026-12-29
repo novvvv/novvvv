@@ -16,7 +16,7 @@ Contact <br>
 
 <h2> Award </h2>
 
-🥇 K-Cyber Security Challenge AI-based malicious code detection No. 1 in the Chungcheong region <br>
+🥇 K-Cyber Security Challenge AI-based malicious code detection - 1st Place, Chungcheong Regional Preliminary <br>
 <a href="https://drive.google.com/file/d/1yPq6ryp7eAoaVPyu5102u1wwmCiC6jOw/view?usp=sharing"><img src="https://img.shields.io/badge/PDF-EA4335?style=flat-square&logo=googledrive&logoColor=white"/></a><br>
 KR : K-Cyber Security Challenge AI 기반 악성코드 탐지 충청권 지역 예선 1위 (2020) <br>
 
