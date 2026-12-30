@@ -10,7 +10,7 @@ Contact <br>
 <a href="mailto:dohana1205@gmail.com"><img src="https://img.shields.io/badge/Gmail-dohana1205@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a><br>
 <a href="https://doildev.com/"><img src="https://img.shields.io/badge/Tech_Blog-doildev.com-000000?style=flat-square"/></a><br>
 <a href="https://novlog.tistory.com/"><img src="https://img.shields.io/badge/Tistory-418K_views-000000?style=flat-square&logo=tistory&logoColor=white"/></a><br>
-<a href="https://doil-cv.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-doil--cv.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white"/></a><br>
+<a href="https://cv.doildev.com/"><img src="https://img.shields.io/badge/Portfolio-cv.doildev.com-000000?style=flat-square&logo=vercel&logoColor=white"/></a><br>
 
 </div>
 
